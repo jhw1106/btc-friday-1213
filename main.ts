@@ -1,5 +1,6 @@
-// $49,240 by Friday: Shorts Cover Into Thin Liquidity — original entry text, at most 160 characters,
-// written to /output/entry.txt for the make.fun gate and judge.
+// $49,240 by Friday: Shorts Cover Into Thin Liquidity — one exact BTC
+// number for next Friday (Dec 18) with one positioning/liquidity reason.
+// At most 160 characters, written to /output/entry.txt for the judge.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
